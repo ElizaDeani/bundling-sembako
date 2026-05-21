@@ -1,0 +1,106 @@
+body{
+    margin:0;
+    font-family:'Segoe UI',sans-serif;
+    background:#f4f6f9;
+}
+
+.wrapper{
+    display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+    width:260px;
+    height:100vh;
+    background:#111827;
+    padding:30px 20px;
+    position:fixed;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+}
+
+.logo{
+    color:white;
+    text-align:center;
+    margin-bottom:40px;
+    font-weight:700;
+}
+
+.menu a{
+    display:block;
+    color:#d1d5db;
+    text-decoration:none;
+    padding:14px 18px;
+    border-radius:14px;
+    margin-bottom:12px;
+    transition:0.3s;
+    font-weight:500;
+}
+
+.menu a:hover,
+.menu a.active{
+    background:#1f2937;
+    color:white;
+}
+
+.logout-btn{
+    display:block;
+    background:#dc3545;
+    color:white;
+    text-align:center;
+    padding:14px;
+    border-radius:14px;
+    text-decoration:none;
+    font-weight:600;
+}
+
+/* MAIN */
+
+.main-content{
+    margin-left:260px;
+    width:calc(100% - 260px);
+    padding:35px;
+}
+
+.header-page h2{
+    font-weight:700;
+}
+
+.header-page p{
+    color:#6b7280;
+}
+
+/* CARD */
+
+.card-stat,
+.card-custom,
+.chart-card{
+    background:white;
+    border-radius:22px;
+    padding:25px;
+    box-shadow:0 4px 20px rgba(0,0,0,0.05);
+}
+
+.card-stat h5{
+    color:#6b7280;
+}
+
+.card-stat h2{
+    margin-top:10px;
+    font-weight:700;
+}
+
+/* TABLE */
+
+.table thead{
+    background:#111827;
+    color:white;
+}
+
+.table{
+    border-radius:20px;
+    overflow:hidden;
+}

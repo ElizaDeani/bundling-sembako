@@ -1,0 +1,386 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+
+    background:linear-gradient(
+        135deg,
+        #d9e8fb,
+        #c9def8,
+        #dcecff
+    );
+
+    min-height:100vh;
+}
+
+/* WRAPPER */
+
+.wrapper{
+    display:flex;
+}
+
+/* SIDEBAR */
+
+.sidebar{
+       overflow:visible;
+    width:220px;
+
+    height:95vh;
+
+    background:#1F4A67;
+
+    position:fixed;
+
+    top:18px;
+    left:18px;
+
+    border-radius:30px;
+
+    padding:22px 16px;
+
+    display:flex;
+    flex-direction:column;
+    justify-content:space-between;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.12);
+}
+
+/* LOGO */
+
+.logo{
+
+    color:white;
+
+    font-size:20px;
+    font-weight:700;
+
+    line-height:1.2;
+
+    margin-bottom:35px;
+}
+
+/* MENU */
+
+.menu{
+
+    display:flex;
+    flex-direction:column;
+
+    gap:8px;
+
+    margin-top:20px;
+
+    position:relative;
+}
+
+.menu a{
+
+    position:relative;
+
+    display:flex;
+    align-items:center;
+
+    padding:12px 18px;
+
+    text-decoration:none;
+
+    color:#dbeafe;
+
+    font-size:14px;
+    font-weight:500;
+
+    border-radius:18px;
+
+    transition:0.25s ease;
+
+    z-index:1;
+}
+
+/* ACTIVE MENU */
+
+.menu a.active{
+
+    background:#d9e8fb;
+
+    color:#1F4A67;
+
+    font-weight:600;
+
+    margin-right:-30px;
+
+    border-top-left-radius:18px;
+    border-bottom-left-radius:18px;
+
+    border-top-right-radius:0;
+    border-bottom-right-radius:0;
+
+    box-shadow:none;
+}
+
+/* EFFECT CUT TOP */
+
+.menu a.active::before{
+
+    content:"";
+
+    position:absolute;
+
+    top:-14px;
+    right:0;
+
+    width:14px;
+    height:14px;
+
+    background:transparent;
+
+    border-bottom-right-radius:14px;
+
+    box-shadow:3px 3px 0 #d9e8fb;
+}
+
+/* EFFECT CUT BOTTOM */
+
+.menu a.active::after{
+
+    content:"";
+
+    position:absolute;
+
+    bottom:-14px;
+    right:0;
+
+    width:14px;
+    height:14px;
+
+    background:transparent;
+
+    border-top-right-radius:20px;
+
+    box-shadow:3px -3px 0 #d9e8fb;
+}
+
+/* HOVER */
+
+.menu a:hover:not(.active){
+
+    background:rgba(255,255,255,0.08);
+
+    color:white;
+}
+
+/* LOGOUT */
+
+.logout-btn{
+
+    background:#ff5b61;
+
+    color:white;
+
+    text-align:center;
+
+    text-decoration:none;
+
+    padding:13px;
+
+    border-radius:16px;
+
+    font-weight:600;
+
+    transition:0.25s;
+}
+
+.logout-btn:hover{
+
+    transform:translateY(-2px);
+
+    background:#ff4d55;
+}
+
+/* MAIN CONTENT */
+
+.main-content{
+
+    margin-left:260px;
+
+    width:calc(100% - 260px);
+
+    padding:40px;
+}
+
+/* TOPBAR */
+
+.topbar{
+
+    margin-bottom:25px;
+}
+
+.topbar h2{
+
+    font-size:34px;
+
+    font-weight:700;
+
+    color:#0f172a;
+
+    margin-bottom:6px;
+}
+
+.topbar p{
+
+    color:#64748b;
+
+    font-size:16px;
+}
+
+/* CARD */
+
+.card-stat,
+.card-box,
+.chart-card{
+
+    background:rgba(255,255,255,0.92);
+
+    border-radius:20px;
+
+    padding:28px;
+
+    border:1px solid rgba(255,255,255,0.5);
+
+    backdrop-filter:blur(10px);
+
+    box-shadow:
+    0 8px 25px rgba(0,0,0,0.06);
+}
+
+/* STAT CARD */
+
+.stat-card h5{
+
+    color:#64748b;
+
+    font-size:15px;
+
+    margin-bottom:12px;
+}
+
+.stat-card h2{
+
+    font-size:26px;
+
+    font-weight:700;
+
+    color:#111827;
+}
+
+/* TABLE */
+
+.table{
+
+    margin-top:10px;
+
+    overflow:hidden;
+
+    border-radius:16px;
+}
+
+.table thead{
+
+    background:#f3f4f6;
+
+    color:#111827;
+}
+
+.table th{
+
+    font-size:15px;
+
+    font-weight:600;
+
+    border:none;
+}
+
+.table td{
+
+    border-color:#e5e7eb;
+}
+
+.table td,
+.table th{
+
+    padding:18px;
+
+    vertical-align:middle;
+}
+
+/* BADGE */
+
+.badge{
+
+    padding:10px 16px;
+
+    border-radius:999px;
+
+    font-size:12px;
+
+    font-weight:600;
+}
+
+/* CHART */
+
+.chart-card canvas{
+
+    margin-top:20px;
+}
+
+/* RESPONSIVE */
+
+@media(max-width:992px){
+
+    .sidebar{
+
+        width:190px;
+    }
+
+    .main-content{
+
+        margin-left:220px;
+
+        width:calc(100% - 220px);
+    }
+}
+
+@media(max-width:768px){
+
+    .sidebar{
+
+        position:relative;
+
+        width:100%;
+
+        height:auto;
+
+        border-radius:0;
+
+        top:0;
+        left:0;
+    }
+
+    .main-content{
+
+        margin-left:0;
+
+        width:100%;
+    }
+
+    .wrapper{
+
+        flex-direction:column;
+    }
+}
